@@ -1,0 +1,51 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "设备变动通知",
+        "description": "监听设备状态变化并推送到微信。选择一个推送通道：",
+        "data": {
+          "channel": "推送通道",
+          "webhook_url": "Webhook 地址（通用通道用）",
+          "secret": "密钥 / Key / Token",
+          "uids": "用户 UID（WxPusher，多个逗号分隔）",
+          "cooldown": "同一设备冷却秒数（防抖）",
+          "entities": "要通知的实体（勾选哪些就只通知哪些，默认全选灯光）",
+          "topic": "标识（可留默认）"
+        }
+      },
+      "names": {
+        "title": "自定义实体名称",
+        "description": "为下方 {count} 个勾选的实体分别设置推送时显示的名称，留空则使用原名称。",
+        "data": {}
+      }
+    },
+    "abort": {
+      "already_configured": "已配置，请勿重复添加"
+    },
+    "error": {
+      "required": "此项必填"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "设备变动通知 - 设置",
+        "data": {
+          "channel": "推送通道",
+          "webhook_url": "Webhook 地址",
+          "secret": "密钥 / Key / Token",
+          "uids": "用户 UID",
+          "cooldown": "冷却秒数",
+          "entities": "要通知的实体（勾选哪些就只通知哪些）",
+          "topic": "标识"
+        }
+      },
+      "names": {
+        "title": "自定义实体名称",
+        "description": "为下方 {count} 个勾选的实体分别设置推送时显示的名称，留空则使用原名称。",
+        "data": {}
+      }
+    }
+  }
+}

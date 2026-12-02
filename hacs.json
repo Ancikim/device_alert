@@ -1,0 +1,7 @@
+{
+  "name": "设备变动通知 (Device Alert)",
+  "render_readme": true,
+  "homeassistant": "2024.1.0",
+  "content_in_root": false,
+  "zip_release": false
+}
